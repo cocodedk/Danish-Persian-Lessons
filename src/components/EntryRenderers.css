@@ -58,16 +58,7 @@
   font-weight: 700;
 }
 
-@media (max-width: 30rem) {
-  .entry-detail {
-    grid-template-columns: auto 1fr;
-  }
-
-  .entry-detail__link {
-    grid-column: 1 / -1;
-  }
-}
-
+/* Before the phone rule, so on a phone the master detail also takes two columns. */
 .entry-detail--master {
   top: 0;
   bottom: auto;
@@ -75,16 +66,17 @@
   text-align: left;
 }
 
-/* On a phone the master detail keeps to a quarter of the screen: the word and
-   its "open lesson" link share the first column, beside the help and audio. */
 @media (max-width: 30rem) {
-  .entry-detail--master {
+  .entry-detail {
     grid-template-columns: auto 1fr;
-    grid-template-areas: 'fa help' 'link help';
-    align-items: start;
   }
 
-  .entry-detail--master .entry-detail__fa { grid-area: fa; }
-  .entry-detail--master .entry-detail__help { grid-area: help; }
-  .entry-detail--master .entry-detail__link { grid-area: link; }
+  /* The link sits under the word, beside the help, to keep the detail short. */
+  .entry-detail__help {
+    grid-row: span 2;
+  }
+
+  .entry-detail__link {
+    grid-column: 1;
+  }
 }
