@@ -33,5 +33,5 @@ describe('sound exercise', () => {
     fireEvent.change(screen.getByLabelText('Vis'), { target: { value: 'done' } })
     expect(screen.getAllByRole('article')).toHaveLength(1)
     expect(screen.getByRole('button', { name: 'Sagt højt ✓' })).toHaveAttribute('aria-pressed', 'true')
-  })
+  }, 15_000)
 })

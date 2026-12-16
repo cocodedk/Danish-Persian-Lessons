@@ -30,8 +30,12 @@ function tile(name: string): HTMLElement {
 }
 
 /** The transport for `entryId`, once the lazily loaded player has arrived. */
+// The player loads lazily; during the full suite its import can take longer
+// than findBy's one-second default.
+const PLAYER_LOAD_TIMEOUT_MS = 5_000
+
 function playButton(clipId: string) {
-  return screen.findByRole('button', { name: `Hør ${APPROVED[clipId]}` })
+  return screen.findByRole('button', { name: `Hør ${APPROVED[clipId]}` }, { timeout: PLAYER_LOAD_TIMEOUT_MS })
 }
 
 function shownEntryId(container: HTMLElement): string | null {
