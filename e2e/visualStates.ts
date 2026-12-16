@@ -115,6 +115,8 @@ export async function prepareVisualState(page: Page, state: VisualState) {
   }
   if (state === 'home') {
     await open(page, '#/')
+    // The audio player loads lazily; without this the shot can catch the page before it.
+    await expect(page.locator('.audio-control').first()).toBeVisible()
     return page.evaluate(() => scrollTo(0, 0))
   }
   if (state === 'index-top') return open(page, '#/lesson/alphabet')
