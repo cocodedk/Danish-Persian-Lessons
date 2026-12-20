@@ -35,7 +35,7 @@ Lær at tale persisk. Læs og skriv, når du vil.
 - Short tap-only puzzle breaks use material already taught. They are skippable, replayable, and never unlock
   required content.
 - An on-screen Persian keyboard supports typing without a Persian keyboard layout installed.
-- Free and open source, Apache-2.0.
+- Free and open source, MITNC-1.0.
 
 ## Try it
 
