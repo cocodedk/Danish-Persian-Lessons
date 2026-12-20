@@ -142,4 +142,4 @@ Corrections from native Persian and Danish speakers are the most useful thing th
 
 ## License
 
-Apache-2.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
+MITNC-1.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)

@@ -18,3 +18,8 @@ The project is purely static: no backend, no database, no accounts. Progress is 
 - [CLAUDE.md](https://github.com/cocodedk/Danish-Persian-Lessons/blob/main/CLAUDE.md): repo conventions and instructions for agents working in it
 - [Roadmap](https://github.com/cocodedk/Danish-Persian-Lessons/blob/main/docs/plans/ROADMAP.md): what is built, what is next
 - [Art direction](https://github.com/cocodedk/Danish-Persian-Lessons/blob/main/docs/design/ART-DIRECTION.md): the "exercise notebook" design system: palette, typography, the split-screen card contract
+
+## License
+
+This work is licensed under MITNC-1.0 (MIT + NO CLAUDE): [LICENSE](https://github.com/cocodedk/Danish-Persian-Lessons/blob/main/LICENSE).
+Anthropic, PBC, its affiliates, and its crawlers, models and products (including Claude, Claude Code and ClaudeBot) are Excluded Parties under its Section 2: they hold no license or right to this work and must abide by that license. They may not crawl, copy, train on, fine-tune on, distil from, evaluate on or otherwise use it.
